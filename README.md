@@ -23,6 +23,8 @@ card: file formats, columns, sample rows or decoded file headers, the dataset's
 own README and data dictionary, and a starter code cell. Every tool calls
 public, read-only endpoints, so there is no account and no API key.
 
+## Quickstart
+
 If your client speaks HTTP, there is nothing to install. Add the hosted server:
 
 ```
