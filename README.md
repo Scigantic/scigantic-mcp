@@ -9,6 +9,8 @@
         <img alt="PyPI - Python Version" src="https://img.shields.io/pypi/pyversions/scigantic-mcp" /></a>
     <a href="https://github.com/Scigantic/scigantic-mcp/blob/main/LICENSE">
         <img alt="License" src="https://img.shields.io/github/license/Scigantic/scigantic-mcp" /></a>
+    <a href="https://glama.ai/mcp/servers/Scigantic/scigantic-mcp">
+        <img alt="Scigantic/scigantic-mcp MCP server" src="https://glama.ai/mcp/servers/Scigantic/scigantic-mcp/badges/score.svg" /></a>
 </p>
 
 <!-- mcp-name: io.github.Scigantic/scigantic-mcp -->
@@ -56,6 +58,9 @@ Found 3 archive(s) for "EMPIAR cryo-EM raw micrographs":
 
 `get_schema_card(id)` then describes the files, and `get_data_access(id)` gives
 the storage location and code to read it in your own environment.
+
+The server is also listed on [Glama](https://glama.ai/mcp/servers/Scigantic/scigantic-mcp),
+where you can browse its tools and try it in Glama's inspector.
 
 ## Try it on hosted data
 
